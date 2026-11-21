@@ -1,0 +1,31 @@
+---
+title: Engineering standards
+description: Baseline quality expectations for Strix projects.
+---
+
+# Engineering standards
+
+## Architecture
+
+- Keep boundaries explicit and dependencies directed.
+- Separate domain rules from transport, persistence, and presentation details.
+- Prefer small modules with clear ownership.
+- Avoid hidden global state and implicit runtime behavior.
+
+## Code quality
+
+- Use consistent formatting and static analysis.
+- Write tests for business rules and critical workflows.
+- Handle errors intentionally; do not silently discard failures.
+- Review security-sensitive and data-changing code carefully.
+
+## Delivery hygiene
+
+- Use meaningful commits and pull requests.
+- Keep environment-specific configuration outside source control.
+- Document migrations and operationally significant changes.
+- Preserve a reproducible setup path.
+
+## Definition of done
+
+A work item is done when its acceptance criteria pass, relevant tests and checks pass, the change is reviewed, documentation is updated, and deployment or handover obligations are met.
