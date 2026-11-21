@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+
+:root {
+  color-scheme: light;
+  --strix-orange: #f7931e;
+  --strix-brown: #2a1e17;
+  --strix-paper: #fbf8f3;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background: var(--strix-paper);
+  color: var(--strix-brown);
+}
