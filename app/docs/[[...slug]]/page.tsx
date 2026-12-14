@@ -1,4 +1,3 @@
-import { DocsLayout } from 'fumadocs-ui/layouts/docs';
 import { DocsPage, DocsBody, DocsTitle, DocsDescription } from 'fumadocs-ui/page';
 import { source } from '@/lib/source';
 import { notFound } from 'next/navigation';
@@ -13,15 +12,13 @@ export default async function Page(props: { params: Promise<{ slug?: string[] }>
   const MDX = page.data.body;
 
   return (
-    <DocsLayout tree={source.pageTree}>
-      <DocsPage toc={page.data.toc}>
-        <DocsTitle>{page.data.title}</DocsTitle>
-        <DocsDescription>{page.data.description}</DocsDescription>
-        <DocsBody>
-          <MDX components={defaultMdxComponents} />
-        </DocsBody>
-      </DocsPage>
-    </DocsLayout>
+    <DocsPage toc={page.data.toc}>
+      <DocsTitle>{page.data.title}</DocsTitle>
+      <DocsDescription>{page.data.description}</DocsDescription>
+      <DocsBody>
+        <MDX components={defaultMdxComponents} />
+      </DocsBody>
+    </DocsPage>
   );
 }
 
