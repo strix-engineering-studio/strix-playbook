@@ -6,6 +6,9 @@
     "operating-model",
     "delivery",
     "engineering-standards",
-    "client-engagement"
+    "client-engagement",
+    "templates",
+    "templates/prd",
+    "templates/sow"
   ]
 }
