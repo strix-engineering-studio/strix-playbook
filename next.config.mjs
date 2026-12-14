@@ -1,11 +1,15 @@
 import { createMDX } from 'fumadocs-mdx/next';
-import { withVercelToolbar } from '@vercel/toolbar/plugins/next';
 
 const withMDX = createMDX();
 
 /** @type {import('next').NextConfig} */
 const config = {
   reactStrictMode: true,
+  output: 'export',
+  trailingSlash: true,
+  images: {
+    unoptimized: true,
+  },
 };
 
 export default withMDX(config);
