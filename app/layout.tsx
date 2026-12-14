@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import { RootProvider } from 'fumadocs-ui/provider/next';
 import './globals.css';
 
 export const metadata = {
@@ -12,7 +13,9 @@ export const metadata = {
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body>{children}</body>
+      <body style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
+        <RootProvider>{children}</RootProvider>
+      </body>
     </html>
   );
 }
