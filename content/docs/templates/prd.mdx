@@ -1,0 +1,174 @@
+---
+title: Product Requirements Document (PRD)
+description: Standard, medium-sized product requirements template for Strix projects.
+---
+
+# Product Requirements Document
+
+> **Strix standard:** Keep this document focused on product intent, scope, user-facing behavior and measurable acceptance. Move deep implementation details into a linked technical specification.
+
+## 1. Document information
+
+| Field | Details |
+|---|---|
+| Product / project | [Name] |
+| PRD ID | PRD-[PRODUCT]-001 |
+| Version / status | 1.0 / Draft |
+| Product owner | [Name] |
+| Engineering lead | [Name] |
+| Date / target release | [Date] / [Date] |
+| Related documents | [SOW, designs, technical specification] |
+
+## 2. Product overview
+
+**Problem:** [What user or business problem exists?]
+
+**Proposed solution:** [What are we building?]
+
+**Target users:** [Primary audience and context.]
+
+**Business objective:** [Why does solving this problem matter?]
+
+## 3. Goals and success metrics
+
+| Goal | Metric | Target / measurement period |
+|---|---|---|
+| [Outcome] | [Metric] | [Target and period] |
+
+Use measurable outcomes. Mark unknown baselines as **TBD** and assign an owner to validate them.
+
+## 4. Users and roles
+
+| Role / persona | Needs | Access / responsibility |
+|---|---|---|
+| [Role] | [Main need] | [Permissions or responsibility] |
+
+Include only roles relevant to this product.
+
+## 5. Scope and priorities
+
+**In scope**
+- [Capability included in this release]
+
+**Out of scope**
+- [Explicit exclusion]
+
+**Future consideration**
+- [Potential later capability]
+
+| Priority | Meaning |
+|---|---|
+| Must | Required for this release to be useful or safe |
+| Should | Important, but release can proceed without it |
+| Could | Useful improvement when capacity permits |
+| Won't | Explicitly excluded from this release |
+
+## 6. Modules and feature summary
+
+| Module | Feature | Summary | Priority |
+|---|---|---|---|
+| [Module] | [Feature] | [What it enables] | Must / Should / Could |
+
+## 7. Functional requirements
+
+Repeat this concise specification for each important feature.
+
+### FR-001 — [Feature name]
+
+**Description:** [Expected behavior and user value.]
+
+**User story:** As a [role], I want [capability], so that [benefit].
+
+**Main flow**
+1. [User action]
+2. [System response]
+3. [Successful outcome]
+
+**Business rules**
+- [Rule that must always be applied.]
+
+**Acceptance criteria**
+- Given [context], when [action], then [observable result].
+- Given [invalid or restricted condition], when [action], then [expected handling].
+
+**Important edge cases:** [Duplicate action, missing data, network failure, permissions, etc.]
+
+**Design reference:** [Figma or link]
+
+## 8. User experience and platforms
+
+- Platforms: [Desktop web / mobile web / Android / iOS]
+- Key journeys: [Link or short description]
+- Design system / Figma: [Link]
+- Responsive behavior: [Expectations]
+- Required states: loading, empty, success and error.
+- Accessibility: [Applicable target, e.g. WCAG 2.2 AA, if required]
+
+## 9. Data and integrations
+
+| Entity / integration | Purpose | Key considerations |
+|---|---|---|
+| [Entity or service] | [Purpose] | [Ownership, validation, dependency] |
+
+Describe important data lifecycle, retention, migration or external service behavior only where relevant.
+
+## 10. Non-functional requirements
+
+| Area | Requirement / measurable target |
+|---|---|
+| Performance | [Response-time target and percentile] |
+| Security | [Authentication, authorization and protection needs] |
+| Availability | [Expected availability, if applicable] |
+| Scalability | [Expected users, traffic or data volume] |
+| Compatibility | [Supported browsers / devices] |
+| Privacy | [Personal-data handling and retention] |
+
+Avoid vague statements such as "fast", "secure" or "scalable"; define a target or mark it TBD with an owner.
+
+## 11. Dependencies, assumptions and risks
+
+| Type | Description | Owner / mitigation |
+|---|---|---|
+| Dependency | [External service, access or decision] | [Owner] |
+| Assumption | [Unverified assumption] | [How it will be checked] |
+| Risk | [Potential delivery or product issue] | [Mitigation] |
+
+## 12. Delivery and acceptance
+
+**Milestones:** [Design, development, QA, UAT, release dates or linked plan.]
+
+**Definition of Done**
+- Must-priority requirements are implemented or explicitly descoped.
+- Acceptance criteria pass.
+- Required tests pass and release-blocking defects are resolved.
+- Security, permissions and key failure paths are checked.
+- Documentation and handover items are complete.
+- Product owner accepts the agreed release scope.
+
+## 13. Open questions and decisions
+
+| Item | Question / decision | Owner | Status |
+|---|---|---|---|
+| [ID] | [Description] | [Name] | Open / Decided |
+
+## 14. Approval and revision history
+
+| Stakeholder | Name | Status / date |
+|---|---|---|
+| Product owner | [Name] | Pending |
+| Engineering lead | [Name] | Pending |
+| Client / business owner | [Name] | Pending |
+
+| Version | Date | Author | Change |
+|---|---|---|---|
+| 1.0 | [Date] | [Name] | Initial draft |
+
+---
+
+## Usage guidance
+
+- Use one PRD per product or independently deliverable release.
+- Keep the core document concise; link detailed API contracts, architecture, test plans and designs instead of copying them here.
+- Every requirement must be clear enough to estimate, implement and verify.
+- Give requirements stable IDs (FR-001, NFR-001) and preserve them when wording changes.
+- Record scope changes and decisions; do not silently overwrite approved requirements.
